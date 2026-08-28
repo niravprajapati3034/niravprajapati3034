@@ -61,6 +61,20 @@
 
 ---
 
+### 🎮 Ramo - AI Escape Room Game
+> Multiplayer AI-generated escape room game
+
+- AI-generated puzzles and storylines (Groq AI)
+- Real-time multiplayer (Socket.io)
+- Dynamic room generation
+- Collaborative gameplay
+
+**Tech:** Angular • NestJS • Socket.io • Groq AI
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/niravprajapati3034/ramo)
+
+---
+
 ## 📊 GitHub Stats
 
 ![Nirav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=niravprajapati3034&show_icons=true&theme=tokyonight)
