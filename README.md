@@ -93,14 +93,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Nirav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=niravprajapati3034&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niravprajapati3034&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nirav-prajapati-0ba8a7186)
